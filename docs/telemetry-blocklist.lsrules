@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13179 domains. Updated 2026-11-29.",
+  "description": "13187 domains. Updated 2026-11-29.",
   "rules": [
     {
       "action": "deny",
@@ -71209,6 +71209,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "allegro-lokalnie.bm521.cc",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "allegro.jfdaily.sbs",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -71399,6 +71406,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "analytics.cloudron.io",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "analytics.csasecurityapp.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -73379,6 +73393,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "apple-supportt.click",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "apple-updates.online",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74276,6 +74297,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "billing.umobix.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "binancethperks.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -76613,6 +76641,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "dashboardkraken.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "data-api.phonedata.me",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -78714,6 +78749,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "gayhrd.top",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "gcaa.com.gh",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -83942,6 +83984,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "oxygentherap.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "oz-cloud.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -86365,6 +86414,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "richpush.co",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "rivonela.shop",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
