@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13207 domains. Updated 2026-11-28.",
+  "description": "13211 domains. Updated 2026-11-29.",
   "rules": [
     {
       "action": "deny",
@@ -77908,6 +77908,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "erisnstxe5jcprkygyznvvftzoqi2cz6dk2sibjxwz4jia6cafzfn3ad.onion",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "errors.trackjs.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -78413,6 +78420,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "finalsalami.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "find-cloudb-us.help",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -79525,13 +79539,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "hsbcau.jrni.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "hubstaff.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79855,6 +79862,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "idevs.co",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "idscan.net",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -89017,6 +89031,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "sucrsalpsnsvrl.netlify.app",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "sufactura-plf.ourhobby.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -89732,6 +89753,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "testecollider.foxspy.com.br",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "tfinr.me",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
