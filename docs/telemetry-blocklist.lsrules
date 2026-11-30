@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13187 domains. Updated 2026-11-29.",
+  "description": "13195 domains. Updated 2026-11-30.",
   "rules": [
     {
       "action": "deny",
@@ -71237,6 +71237,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "allegrolokalnie.aukcja-73819465.cfd",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "allownotification.net",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74213,6 +74220,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "beta.smstracker.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "bf.st",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -77313,7 +77327,21 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "doctolib-dossier.bolt.host",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "docviewerportal.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "dofpod.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -78763,6 +78791,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "gcdsdk.appsflyer.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "gekkospy-new-production.up.railway.app",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -81114,6 +81149,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "libragove.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "library-update.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -82130,6 +82172,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "megapush.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "melhores-descontos.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -91286,6 +91335,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "wallet-security-check.net",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "wallet.trezor.io.258660e1-client.id",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
