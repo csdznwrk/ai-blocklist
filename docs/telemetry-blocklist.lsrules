@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13613 domains. Updated 2026-12-06.",
+  "description": "13625 domains. Updated 2026-12-07.",
   "rules": [
     {
       "action": "deny",
@@ -70117,6 +70117,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "2027-dataleaks.at",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "222kiwhjr3vwgmbibxqqn5emuy0hfltf.lambda-url.ap-northeast-3.on.aws",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -70874,6 +70881,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "admin.mtrtb.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "adorefashionaccessories.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -78951,6 +78965,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "estiahealth.com.au",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "etruscaia.it",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79595,6 +79616,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "florabrocuisine.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "flower.snoopza.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79722,6 +79750,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "fortegra.mountmykey.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "forticlient-vpn.org",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -82318,6 +82353,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "kuvvaitsecure.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "kvshdi.birxpk.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -82592,6 +82634,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "lifecircle-223805.firebaseio.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "lifestance.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -84467,6 +84516,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "mu.tl1ic.shop",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "mubuai.net",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -85448,6 +85504,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "nutralove.co",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "nycers.org",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -88226,6 +88289,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "ratedbronzecrafts.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "ravenjs.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -89381,6 +89451,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "scanmalware.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "scientiamobile.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -90306,6 +90383,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "signifyslight.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "signsafe.xyz",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
