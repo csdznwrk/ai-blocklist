@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13319 domains. Updated 2026-12-18.",
+  "description": "13323 domains. Updated 2026-12-18.",
   "rules": [
     {
       "action": "deny",
@@ -71034,6 +71034,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "aidkit.org",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "aipythondevs.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79708,6 +79715,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "honeygain.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "honolulu.gov",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -90452,6 +90466,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "thiverval-grignon.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "threatmetrix.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -93183,6 +93204,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "zeotap.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "zh.ch",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
