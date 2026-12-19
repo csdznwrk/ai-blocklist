@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13331 domains. Updated 2026-12-19.",
+  "description": "13341 domains. Updated 2026-12-19.",
   "rules": [
     {
       "action": "deny",
@@ -70943,6 +70943,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "agenciagrowupdigital.com.br",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "agent-intake.logs.datadoghq.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -71385,6 +71392,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "ams1.b.adnxs.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "analisisgov.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -75689,6 +75703,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "cloudconnect.ink",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "cloudfilebridge.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -75816,6 +75837,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "cnn24-7.online",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "cnpj-sistema-sim.mywire.org",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -77097,6 +77125,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "deducedefend.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "deep-seek-welcome.kozow.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -78392,6 +78427,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "fakeupdate.net",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "faktura.pl",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -80211,6 +80253,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "ig-gaming.mom",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "igexin.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -81072,6 +81121,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "key-release.sbs",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "keyadapter.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -81927,6 +81983,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "lu-userapi.live",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "lubodomdlya.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -85329,6 +85392,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "popsonglist.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "portal-apps1.mywire.org",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
