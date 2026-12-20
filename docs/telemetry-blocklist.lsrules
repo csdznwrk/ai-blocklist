@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13309 domains. Updated 2026-12-20.",
+  "description": "13289 domains. Updated 2026-12-20.",
   "rules": [
     {
       "action": "deny",
@@ -70432,13 +70432,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "accucratetruck.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "acdn.adnxs.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -71006,20 +70999,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "ai-girlfriends.lat",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "ai-girlfriends.sbs",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "ai-nexora.sbs",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -71070,13 +71049,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "airship.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "aistylesdvagent.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -71195,6 +71167,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "allegro.lunanews.xyz",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "allegro.ofert89423.sbs",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -71294,20 +71273,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "amazon-cz.eu",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "amazon-promo.one",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "ambcrypto.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -73624,13 +73589,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "armorrush.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "armradio.org",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -73702,13 +73660,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "asknapkin.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "asrqd.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -74114,13 +74065,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "bcznp.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "bd-mainserver.herokuapp.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74359,13 +74303,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "bitfliyer.digital",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "bitly.bz",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74430,13 +74367,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "blackstone.legal-setup.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "bleakmidnight.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -74926,6 +74856,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "camper.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "cancel-renew-sub.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74940,14 +74877,28 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "cardapioweb.com",
+      "remote-domains": "carltonfields.secureappsettings.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "carltonfields.secureappsettings.com",
+      "remote-domains": "cart-registration-payment-1492725479.asarico21.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "cart-registration-payment-6267786202.asarico21.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "cart-registration-payment-6793916890.asarico21.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -75235,6 +75186,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "cdp.mixpanel.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "cedarbrook.space",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -76270,20 +76228,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "coveragemywayo.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "coveragsywayo.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "cp.mspyonline.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -76782,13 +76726,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "dasdasdikasjdas.click",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "dashboard.gsresponder.live",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -77929,13 +77866,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "elgonwilzliams.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "elifluousscintillam.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -78070,13 +78000,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "errors.trackjs.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "ertyhj.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -78917,13 +78840,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "freemobilespy.net",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "freescanonline.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -80946,13 +80862,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "jssdny.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "kadam.net",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -81129,13 +81038,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "kochava.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "kodaimatsuda.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -81591,13 +81493,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "lloydsbank-passkeys.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "lnpoct.ba9kgc.icu",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -83333,13 +83228,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "musordrop.bar",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "mxspy.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -83795,13 +83683,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "newbuesirnesskit.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "newimaceformen.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -83950,13 +83831,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "node-api.theonespy.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "node.elloryai.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -84433,13 +84307,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "orders-amazon-com.advancedfences.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "orientethanol.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -85105,13 +84972,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "pixel.eyeota.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -86259,13 +86119,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "protrack.neeco.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "proxy-blue.apigw-east.api.dh.comcast.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -86469,13 +86322,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "python.zip",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "pznhwdk.cfd",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -86638,6 +86484,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "raccoonstealer.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "racetopprint.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -87023,13 +86876,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "revenuecat.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "rewardsrebtelpoint.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -87918,6 +87764,27 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "seed1.xyzandthehomebois.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "seed2.xyzandthehomebois.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "seed3.xyzandthehomebois.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "seg.audigent.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -88472,6 +88339,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "shumaker.secureappsettings.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "shwdll.eu.cc",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -91502,6 +91376,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "updatemy-subscription.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "updateversion.online",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -91517,13 +91398,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "updpkg.net",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "upensx.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -91971,6 +91845,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "vijaysales.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "viki-play.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -91999,13 +91880,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "virtualfasditagent.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "visit.tealiumiq.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -92014,13 +91888,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "visitortrack.net",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "visualcreates3.s3.us-east-1.amazonaws.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -93029,13 +92896,6 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "youtubee.life",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
-      "remote-domains": "yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
