@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13390 domains. Updated 2026-12-23.",
+  "description": "13401 domains. Updated 2026-12-23.",
   "rules": [
     {
       "action": "deny",
@@ -73267,6 +73267,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "api.zfighterhub.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "api007.foxspy.com.br",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74073,6 +74080,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "ats.rlcdn.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "attainhealtha.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -75291,6 +75305,20 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "carboniferous.top",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "careernet.co.kr",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "careers-surveillance-jacob-grown.trycloudflare.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -78790,6 +78818,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "ferrofazestruturas.com.br",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "fgbvtrewsd09879809.eu.cc",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79868,6 +79903,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "hanakk.co.kr",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "haqerra.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -80912,6 +80954,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "integ.euid.eu",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "intentba.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -83005,6 +83054,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "metrics.mzstatic.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "mfa-access-vm1lfrev.marktpleinen.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -88331,6 +88387,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "sej.co.jp",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "selectedpazzle.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -89221,6 +89284,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "solidgatedomain.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "solidity-foundry-kit.surge.sh",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -92602,6 +92672,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "wasm.web.mine.tf",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "water26.sportsontheweb.net",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
