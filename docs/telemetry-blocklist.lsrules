@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13517 domains. Updated 2026-12-25.",
+  "description": "13518 domains. Updated 2026-12-25.",
   "rules": [
     {
       "action": "deny",
@@ -77271,13 +77271,6 @@
     {
       "action": "deny",
       "process": "any",
-      "remote-domains": "cushiondrum.com",
-      "notes": "telemetry-blocklist-plus",
-      "disabled": false
-    },
-    {
-      "action": "deny",
-      "process": "any",
       "remote-domains": "customer.io",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79064,6 +79057,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "evt17.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "ex0tqccmfg2qwv8.icu",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -93050,6 +93050,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "uxcam.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "uyuiu.icu",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
