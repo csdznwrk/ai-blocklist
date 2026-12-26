@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13493 domains. Updated 2026-12-26.",
+  "description": "13507 domains. Updated 2026-12-26.",
   "rules": [
     {
       "action": "deny",
@@ -70306,6 +70306,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "504e1aea.host.njalla.net",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "5111111.xyz",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -75535,6 +75542,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "cache.nikkelauncher.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "cakesdrum.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79427,6 +79441,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "finals-nelson-eval-rounds.trycloudflare.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "finalsalami.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -79750,6 +79771,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "france-registre.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "freeassange.tech",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -80345,6 +80373,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "hanakk.co.kr",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "hans-beaver-bars-mariah.trycloudflare.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -81717,6 +81752,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "jellybat.net",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "jihiha.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -84600,6 +84642,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "necessarily-starts-descending-black.trycloudflare.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "needle.483rm5yr.cyou",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -84755,6 +84804,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "nielseniq.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "nikkelauncher.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -84923,6 +84979,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "notifyme.network",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "notimundo.press",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -86112,6 +86175,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "portalbillingonline.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "poslaivtw.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -87176,6 +87246,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "pub-38c23020e9a6408d9621b63410ce4736.r2.dev",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -87953,6 +88030,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "ripe-finals-elliott-quantum.trycloudflare.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "rl.dc.rubiconproject.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -88087,6 +88171,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "rs.rudderstack.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "rt-english.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -93694,6 +93785,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "wuvtl.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "wvvw-cliente.asesoriaenlinea-web.click",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
