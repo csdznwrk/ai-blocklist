@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13491 domains. Updated 2026-12-26.",
+  "description": "13493 domains. Updated 2026-12-26.",
   "rules": [
     {
       "action": "deny",
@@ -70390,6 +70390,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "643.cc",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "69-165-75-105.sslip.io",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -80737,6 +80744,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "hzdy.birxpk.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "hzzdqc.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
