@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13399 domains. Updated 2027-01-01.",
+  "description": "13405 domains. Updated 2027-01-01.",
   "rules": [
     {
       "action": "deny",
@@ -80414,6 +80414,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "hispeedmail00.flazio.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "hivinest.online",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -81339,6 +81346,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "installcore.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "installflie.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -82830,6 +82844,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "mail.spymasterpro.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "mailcookies.net",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -85385,6 +85406,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "pawns.app",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "paytochka24.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -92622,6 +92650,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "vo.la",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "voegol.com.br",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -93652,6 +93687,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "yintak.cam",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "ylxlp.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
