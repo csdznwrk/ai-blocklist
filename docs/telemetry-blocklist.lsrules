@@ -1,6 +1,6 @@
 {
   "name": "Telemetry + Malware Blocklist",
-  "description": "13404 domains. Updated 2027-01-02.",
+  "description": "13414 domains. Updated 2027-01-02.",
   "rules": [
     {
       "action": "deny",
@@ -70761,6 +70761,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "adobfilish.online",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "ads-game-187f4.firebaseapp.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -71175,6 +71182,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "airship.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "aj.scriptcachehub.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -74051,6 +74065,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "attendance.region11.nia.gov.ph",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "atx.ailoot.ai.id",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -74947,6 +74968,13 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "braze-okta.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "braze.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -75109,6 +75137,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "btmob.net",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "budgetoffice.gov.ng",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -80379,6 +80414,20 @@
     {
       "action": "deny",
       "process": "any",
+      "remote-domains": "homedesk.live",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "homedesk.space",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
       "remote-domains": "homelygrill.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
@@ -82032,6 +82081,13 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "kyokai.ccwu.cc",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "kyokaikenpo.ccwu.cc",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
@@ -87198,6 +87254,20 @@
       "action": "deny",
       "process": "any",
       "remote-domains": "qbot-c2.net",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "qd.scriptcachehub.com",
+      "notes": "telemetry-blocklist-plus",
+      "disabled": false
+    },
+    {
+      "action": "deny",
+      "process": "any",
+      "remote-domains": "qd.typescripthub.com",
       "notes": "telemetry-blocklist-plus",
       "disabled": false
     },
